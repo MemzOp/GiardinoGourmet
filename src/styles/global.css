@@ -1,0 +1,56 @@
+/* ------- RESET ------- */
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;    
+}
+
+
+/* Identidade global — cores comuns a todas as estações */
+:root {
+
+
+  --color-global-background: #f5f1e5;
+  --color-global-surface: #fcf9f0;
+  --color-global-text: #303b2d;
+  --color-global-text-muted: #62695c;
+  --color-global-primary: #65764b;
+  --color-global-accent: #d7b477;
+  --color-global-border: #d8d2c4;
+  --color-text-highlight: var(--color-global-primary);
+
+  --color-summer-background: #f4ead7;
+  --color-summer-surface: #fcf7eb;
+  --color-summer-text: #3b3b2d;
+  --color-summer-accent: #b9583d;
+  --color-summer-detail: #d8ad4e;
+
+  --color-winter-background: #332d29;
+  --color-winter-surface: #3a332e;
+  --color-winter-text: #f1e7d6;
+  --color-winter-accent: #c17b5c;
+  --color-winter-detail: #d3ad75;
+
+
+  --font-title: "Alex Brush", cursive;
+  --font-body: "DM Sans", sans-serif;
+}
+
+.text-highlight {
+  color: var(--color-text-highlight);
+
+}
+
+.theme-summer {
+  --color-text-highlight: var(--color-summer-accent);
+}
+
+.theme-winter {
+  --color-text-highlight: var(--color-winter-detail);
+}
+
+
+
+
+
