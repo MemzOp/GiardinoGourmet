@@ -40,9 +40,9 @@
             <div class="section-info-esquerda">
 
             <div class="section-principal-textos">
-            <p>Primavera ° 07H ÀS 11H30</p>
-            <h2> A manhã floresce à mesa</h2>
-            <p>Pães quentinhos, frutas da estação e café passsado sem pressa. Um começo de dia com gosto de coisa boa</p>
+            <p id="season-label">Primavera ° 07H ÀS 11H30</p>
+            <h2 id="hero-title">A manhã floresce à mesa</h2>
+            <p id="hero-description">Pães quentinhos, frutas da estação e café passado sem pressa. Um começo de dia com gosto de coisa boa.</p>
             </div>
 
             <div class="section-principal-botoes">
@@ -59,11 +59,11 @@
 
 
            
-             <div class = section-principal-mudanca-botes>
+            <div class="section-principal-mudanca-botes">
             <ul>
-                <li><a href="">Manhã ° Primavera</a></li>
-                <li><a href="">Almoço ° Verão</a></li>
-                <li><a href="">Jantar ° Inverno</a></li>
+                <li><button type="button" class="season-tab" data-season="morning" aria-pressed="true">Manhã ° Primavera</button></li>
+                <li><button type="button" class="season-tab" data-season="lunch" aria-pressed="false">Almoço ° Verão</button></li>
+                <li><button type="button" class="season-tab" data-season="night" aria-pressed="false">Noite ° Inverno</button></li>
             </ul>
            
              </div>
@@ -71,15 +71,15 @@
 
         <section class="section-cardapio">
             <div class="section-cardapio-textos-esquerda">
-                <p>DA NOSSA MANHÃ</p>
-                <h2>Mais cor, mais sabor</h2>
+                <p id="menu-eyebrow">DA NOSSA MANHÃ</p>
+                <h2 id="menu-title">Mais cor, mais sabor</h2>
             </div>
             
             <div class="section-cardapio-textos-direita">
-                <p>Ingredientes frescos, preparos da casa e aquele tempinho extra para aproveitar.</p>
+                <p id="menu-description">Ingredientes frescos, preparos da casa e aquele tempinho extra para aproveitar.</p>
             </div>
 
-            <div class="card-cardapio">
+            <div class="card-cardapio" data-menu-card>
                 <img src="./src/images/cardapio1.png" alt="Imagem de um prato de comida italiana">
                 <p>01° DA ESTAÇÃO</p>
                 <h3>Panquecas Americanas</h3>
@@ -94,7 +94,7 @@
                 </div>
                 
             </div>
-            <div class="card-cardapio">
+            <div class="card-cardapio" data-menu-card>
                 <img src="./src/images/cardapio2.png" alt="Imagem de um prato de comida italiana">
                 <p>02° DA ESTAÇÃO</p>
                 <h3>Ovos & pão de fermentação material</h3>
@@ -109,7 +109,7 @@
                 </div>
                 
             </div>
-            <div class="card-cardapio">
+            <div class="card-cardapio" data-menu-card>
                 <img src="./src/images/cardapio3.png" alt="Imagem de um prato de comida italiana">
                 <p>03° DA ESTAÇÃO</p>
                 <h3>Bowl de frutas & granola</h3>
@@ -183,6 +183,6 @@
    </footer>
 
 
-    
+    <script src="./src/scripts/tabs.js" defer></script>
 </body>
 </html>

@@ -42,12 +42,49 @@
 
 }
 
+
+
+/* FEITO NA IA, PARA MUDANÇA DE TEMAS CONFORME O JAVASCRIPT */
+
 .theme-summer {
   --color-text-highlight: var(--color-summer-accent);
+  --page-background: var(--color-summer-background);
+  --page-surface: var(--color-summer-surface);
+  --page-text: var(--color-summer-text);
 }
 
 .theme-winter {
   --color-text-highlight: var(--color-winter-detail);
+  --page-background: var(--color-winter-background);
+  --page-surface: var(--color-winter-surface);
+  --page-text: var(--color-winter-text);
+}
+
+.theme-spring {
+  --page-background: var(--color-global-background);
+  --page-surface: var(--color-global-surface);
+  --page-text: var(--color-global-text);
+}
+
+body {
+  background: var(--page-background, var(--color-global-background));
+  color: var(--page-text, var(--color-global-text));
+  font-family: var(--font-body);
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+.card-cardapio {
+  background: var(--page-surface, var(--color-global-surface));
+}
+
+.season-tab {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.season-tab[aria-pressed="true"] {
+  color: var(--color-text-highlight);
 }
 
 
