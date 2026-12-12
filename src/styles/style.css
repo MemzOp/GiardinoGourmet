@@ -1,0 +1,309 @@
+/* ------------- HEADER ------------- */
+header {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.header-information,
+.header-navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-information {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-global-border);
+    color: var(--color-global-text-muted);
+    font-size: 12px;
+}
+
+.header-navegacao {
+    padding: 18px 0;
+}
+
+.header-navegacao h1 {
+    color: var(--color-global-text);
+    font-family: var(--font-title);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.header-navegacao nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.header-navegacao nav a {
+    color: var(--color-global-text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.header-navegacao nav a:hover {
+    color: var(--color-text-highlight);
+}
+
+/* ------------- CONTEÚDO PRINCIPAL ------------- */
+main {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.section-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 70px 0 45px;
+}
+
+.section-info-esquerda {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 48%;
+}
+
+.section-principal-textos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section-principal-textos > p:first-child,
+.section-cardapio-textos-esquerda > p,
+.section-cozinha-textos > p {
+    color: var(--color-text-highlight);
+    font-family: var(--font-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.section-principal-textos h2,
+.section-cardapio h2,
+.section-cozinha h2,
+.section-horarios h3 {
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-title);
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.section-principal-textos > p:last-child,
+.section-cardapio-textos-direita p,
+.section-cozinha-descricao p {
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.section-principal-botoes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.section-principal-botoes a,
+.section-cozinha-descricao a {
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.section-principal-botoes a:first-child {
+    padding: 12px 20px;
+    border-radius: 4px;
+    background-color: var(--color-global-primary);
+    color: #ffffff;
+}
+
+.section-info-direita {
+    width: 45%;
+}
+
+.section-info-direita img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+/* ------------- ABAS DE ESTAÇÃO ------------- */
+.section-principal-mudanca-botes {
+    width: 100%;
+}
+
+.section-principal-mudanca-botes ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+.season-tab {
+    padding: 10px 18px;
+    border: 1px solid var(--color-global-border);
+    border-radius: 25px;
+    background-color: transparent;
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.season-tab:hover,
+.season-tab[aria-pressed="true"] {
+    border-color: var(--color-text-highlight);
+    color: var(--color-text-highlight);
+}
+
+/* ------------- CARDÁPIO ------------- */
+.section-cardapio {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 70px 0;
+}
+
+.section-cardapio-textos-esquerda,
+.section-cardapio-textos-direita {
+    width: 48%;
+}
+
+.section-cardapio-textos-direita {
+    display: flex;
+    align-items: flex-end;
+}
+
+.card-cardapio {
+    width: 31%;
+    padding-bottom: 18px;
+    border-radius: 5px;
+    background-color: var(--page-surface, var(--color-global-surface));
+}
+
+.card-cardapio img {
+    width: 100%;
+    border-radius: 5px 5px 0 0;
+}
+
+.card-cardapio > p,
+.card-cardapio h3,
+.cardapio-details,
+.cardapio-preco-details {
+    margin-right: 18px;
+    margin-left: 18px;
+}
+
+.card-cardapio > p {
+    margin-top: 18px;
+    color: var(--color-text-highlight);
+    font-family: var(--font-body);
+    font-size: 11px;
+}
+
+.card-cardapio h3 {
+    margin-top: 8px;
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-title);
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.cardapio-details {
+    margin-top: 8px;
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 13px;
+}
+
+.cardapio-preco-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 12px;
+}
+
+.images-cardapio-esteticos {
+    display: none;
+}
+
+/* ------------- COZINHA E HORÁRIOS ------------- */
+.section-cozinha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 0 80px;
+}
+
+.section-cozinha-imagem-esquerda,
+.section-cozinha-textos-direito {
+    width: 45%;
+}
+
+.section-cozinha-imagem-esquerda img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.section-cozinha-textos-direito,
+.section-cozinha-textos,
+.section-cozinha-descricao {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.section-horarios {
+    padding: 60px 0;
+    border-top: 1px solid var(--color-global-border);
+}
+
+.section-horarios h3 {
+    margin-bottom: 25px;
+}
+
+.section-horarios-detalhes {
+    display: flex;
+    gap: 18px;
+}
+
+.section-horarios-detalhes-card {
+    width: 30%;
+    padding: 18px;
+    border: 1px solid var(--color-global-border);
+    border-radius: 4px;
+}
+
+.section-horarios-detalhes-card span {
+    color: var(--color-text-highlight);
+    font-family: var(--font-title);
+    font-size: 22px;
+}
+
+.section-horarios-detalhes-card p {
+    margin-top: 8px;
+    color: var(--page-text, var(--color-global-text));
+    font-family: var(--font-body);
+    font-size: 13px;
+}
+
+/* ------------- FOOTER ------------- */
+footer {
+    padding: 30px 0;
+    border-top: 1px solid var(--color-global-border);
+    color: var(--page-text, var(--color-global-text));
+    text-align: center;
+}
+
