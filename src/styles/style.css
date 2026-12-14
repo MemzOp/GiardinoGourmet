@@ -1,4 +1,4 @@
-/* ------------- HEADER ------------- */
+﻿/* ------------- HEADER ------------- */
 header {
     width: 90%;
     margin: 0 auto;
@@ -137,12 +137,16 @@ main {
 .section-principal-mudanca-botes ul {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
+
+    gap: 30px;
     list-style: none;
 }
 
 .season-tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     padding: 10px 18px;
     border: 1px solid var(--color-global-border);
     border-radius: 25px;
@@ -150,7 +154,12 @@ main {
     color: var(--page-text);
     font-family: var(--font-body);
     font-size: 13px;
-    cursor: pointer;
+    
+}
+
+.season-tab-icon {
+    width: 18px;
+    height: 18px;
 }
 
 /* ------------- CARDÁPIO ------------- */
@@ -225,7 +234,16 @@ main {
 }
 
 .images-cardapio-esteticos {
-    display: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.images-cardapio-esteticos img {
+    width: 90px;
+    height: auto;
+    border-radius: 0;
 }
 
 /* ------------- COZINHA E HORÁRIOS ------------- */
@@ -296,4 +314,5 @@ footer {
     color: var(--page-text);
     text-align: center;
 }
+
 
