@@ -23,7 +23,7 @@ header {
 }
 
 .header-navegacao h1 {
-    color: var(--color-global-text);
+    color: var(--page-text);
     font-family: var(--font-title);
     font-size: 36px;
     font-weight: 400;
@@ -37,14 +37,10 @@ header {
 }
 
 .header-navegacao nav a {
-    color: var(--color-global-text);
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 14px;
     text-decoration: none;
-}
-
-.header-navegacao nav a:hover {
-    color: var(--color-text-highlight);
 }
 
 /* ------------- CONTEÚDO PRINCIPAL ------------- */
@@ -75,7 +71,7 @@ main {
     gap: 14px;
 }
 
-.section-principal-textos > p:first-child,
+.section-principal-textos p:first-child,
 .section-cardapio-textos-esquerda > p,
 .section-cozinha-textos > p {
     color: var(--color-text-highlight);
@@ -88,16 +84,16 @@ main {
 .section-cardapio h2,
 .section-cozinha h2,
 .section-horarios h3 {
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-title);
     font-size: 48px;
     font-weight: 400;
 }
 
-.section-principal-textos > p:last-child,
+.section-principal-textos p:last-child,
 .section-cardapio-textos-direita p,
 .section-cozinha-descricao p {
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 16px;
     line-height: 1.6;
@@ -111,13 +107,13 @@ main {
 
 .section-principal-botoes a,
 .section-cozinha-descricao a {
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 14px;
     text-decoration: none;
 }
 
-.section-principal-botoes a:first-child {
+.section-principal-botoes a {
     padding: 12px 20px;
     border-radius: 4px;
     background-color: var(--color-global-primary);
@@ -151,16 +147,10 @@ main {
     border: 1px solid var(--color-global-border);
     border-radius: 25px;
     background-color: transparent;
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 13px;
     cursor: pointer;
-}
-
-.season-tab:hover,
-.season-tab[aria-pressed="true"] {
-    border-color: var(--color-text-highlight);
-    color: var(--color-text-highlight);
 }
 
 /* ------------- CARDÁPIO ------------- */
@@ -186,7 +176,7 @@ main {
     width: 31%;
     padding-bottom: 18px;
     border-radius: 5px;
-    background-color: var(--page-surface, var(--color-global-surface));
+    background-color: var(--page-surface);
 }
 
 .card-cardapio img {
@@ -211,7 +201,7 @@ main {
 
 .card-cardapio h3 {
     margin-top: 8px;
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-title);
     font-size: 25px;
     font-weight: 400;
@@ -219,7 +209,7 @@ main {
 
 .cardapio-details {
     margin-top: 8px;
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 13px;
 }
@@ -229,7 +219,7 @@ main {
     justify-content: space-between;
     gap: 10px;
     margin-top: 20px;
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 12px;
 }
@@ -294,7 +284,7 @@ main {
 
 .section-horarios-detalhes-card p {
     margin-top: 8px;
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     font-family: var(--font-body);
     font-size: 13px;
 }
@@ -303,7 +293,7 @@ main {
 footer {
     padding: 30px 0;
     border-top: 1px solid var(--color-global-border);
-    color: var(--page-text, var(--color-global-text));
+    color: var(--page-text);
     text-align: center;
 }
 
